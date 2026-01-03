@@ -1,0 +1,12 @@
+Query: h
+hello help helmet happy 
+
+Query: he
+hello help helmet 
+
+Query: z
+zebra zoo zoom 
+
+Query: ha
+happy 
+

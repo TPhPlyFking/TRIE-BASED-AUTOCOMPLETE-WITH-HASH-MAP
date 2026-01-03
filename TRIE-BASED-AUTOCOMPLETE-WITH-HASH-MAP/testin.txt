@@ -1,0 +1,14 @@
+8
+Hello
+heLLo
+HELP
+helmet
+Happy
+Zebra
+Zoom
+zOo
+4
+h 5
+he 3
+z 5
+ha 3
